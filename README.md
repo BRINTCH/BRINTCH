@@ -1,6 +1,6 @@
 ![BRINTCH — I write code. I build hardware. I invent.](https://raw.githubusercontent.com/BRINTCH/BRINTCH/main/assets/brintch.svg)
 
-# Geoffrey Ngoula
+# Brintch-Geoffrey Ngoula
 **Software Developer & Hardware Inventor**
 
 I build software and invent electronic devices. My favorite part is making the two work together, from the first circuit sketch to the moment a prototype responds to a command.
