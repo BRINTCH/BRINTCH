@@ -1,28 +1,25 @@
-# Geoffrey Ngoula · BRINTCH
+![BRINTCH — I write code. I build hardware. I invent.](https://raw.githubusercontent.com/BRINTCH/BRINTCH/main/assets/brintch.svg)
 
+# Geoffrey Ngoula
 **Software Developer & Hardware Inventor**
 
-I develop software and build electronic prototypes. I especially enjoy projects where I can design a circuit, write the C++ firmware that drives it, and test how the two work together.
+I build software and invent electronic devices. My favorite part is making the two work together, from the first circuit sketch to the moment a prototype responds to a command.
 
-## Featured project · [LED Visual Signal System](https://github.com/BRINTCH/LED-Visual-Signal-System.)
+### What I do
 
-[![Two 100 ms pulses every 1.5 seconds on Arduino pin D12](https://raw.githubusercontent.com/BRINTCH/LED-Visual-Signal-System./main/signal.svg)](https://github.com/BRINTCH/LED-Visual-Signal-System.)
+- **Software development** · I write C++ programs, design command interfaces and build automated tests to catch timing errors.
+- **Electronics** · I design circuits around microcontrollers, simulate them in Wokwi and write the firmware that controls them.
 
-How can I tell at a glance whether an Arduino is still running its main loop? I use a single LED and a distinctive double flash.
+### Tools I use
 
-- **Electronics** · A red LED and a 220 Ω resistor connect to pin D12. The circuit can be simulated in Wokwi.
-- **Software** · The firmware switches between four modes over serial. Using `millis()` leaves the loop free to handle input between flashes.
-- **Testing** · C++ tests check pulse timing, serial commands and timer rollover without a physical board.
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" width="32" height="32" align="middle" alt=""> **C++** &nbsp; &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/arduino/arduino-original.svg" width="32" height="32" align="middle" alt=""> **Arduino** &nbsp; &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="32" height="32" align="middle" alt=""> **Git**
 
-[Read the firmware](https://github.com/BRINTCH/LED-Visual-Signal-System./blob/main/VisualSignal/VisualSignal.ino) · [Explore the tests](https://github.com/BRINTCH/LED-Visual-Signal-System./blob/main/tests/signal.cpp) · [Guide en français](https://github.com/BRINTCH/LED-Visual-Signal-System./blob/main/README.fr.md)
+### Featured project
 
-<details>
-<summary>À propos de moi en français</summary>
-
-Je suis développeur logiciel et inventeur en électronique. J’aime concevoir le circuit, programmer le microcontrôleur et tester le comportement de l’ensemble. Avec mon projet LED, deux éclats suffisent pour voir que la boucle du programme continue de tourner.
-
-</details>
+[**LED Visual Signal System**](https://github.com/BRINTCH/LED-Visual-Signal-System.) · A programmable status light that shows at a glance whether an Arduino is still running its main loop.
 
 ---
 
-**BRINTCH** · *I write code. I build hardware. I invent.*
+### En français
+
+Je suis **développeur logiciel et inventeur en électronique**. J’aime pouvoir passer du code au circuit et du circuit au code. Quand je conçois un prototype, je dessine le montage, je le simule, puis je programme le microcontrôleur et je teste ses réactions.
