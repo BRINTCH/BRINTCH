@@ -1,11 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
 <title>BRINTCH — I write code. I build hardware. I invent.</title>
-<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#284459"/></pattern></defs>
-<rect width="1000" height="250" rx="20" fill="#0b1828"/>
-<rect width="1000" height="250" fill="url(#grid)"/>
-<g font-family="DejaVu Sans, sans-serif"><text x="49" y="126" font-size="90" font-weight="bold" letter-spacing="4" fill="white">BRINTCH</text>
-<text x="55" y="183" font-size="24" fill="#71efd3">I write code. I build hardware. I invent.</text></g>
-<g transform="translate(786 125)" fill="none" stroke="#429dba" stroke-width="3">
-<g transform="rotate(0)"><path d="M-36 -64v-22l-40 -40M-12 -64v-40M12 -64v-25l46 -46M36 -64v-14l26 -26h32"/><circle cx="-12" cy="-108" r="4"/><circle cx="98" cy="-104" r="4" fill="#72f5d2"/></g><g transform="rotate(90)"><path d="M-36 -64v-22l-40 -40M-12 -64v-40M12 -64v-25l46 -46M36 -64v-14l26 -26h32"/><circle cx="-12" cy="-108" r="4"/><circle cx="98" cy="-104" r="4" fill="#72f5d2"/></g><g transform="rotate(180)"><path d="M-36 -64v-22l-40 -40M-12 -64v-40M12 -64v-25l46 -46M36 -64v-14l26 -26h32"/><circle cx="-12" cy="-108" r="4"/><circle cx="98" cy="-104" r="4" fill="#72f5d2"/></g><g transform="rotate(270)"><path d="M-36 -64v-22l-40 -40M-12 -64v-40M12 -64v-25l46 -46M36 -64v-14l26 -26h32"/><circle cx="-12" cy="-108" r="4"/><circle cx="98" cy="-104" r="4" fill="#72f5d2"/></g>
-<rect x="-64" y="-64" width="128" height="128" rx="16" stroke="#72f5d2" fill="#102c3e"/>
-<path d="M-25 -17l-18 17 18 17M25 -17l18 17 -18 17M8 -29l-16 58" stroke="#72f5d2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+<defs>
+<linearGradient id="bg"><stop stop-color="#032550"/><stop offset=".36" stop-color="#060a11"/><stop offset=".64" stop-color="#060a11"/><stop offset="1" stop-color="#003328"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#007bff"/><stop offset="1" stop-color="#00ffaa"/></linearGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#abeaff" opacity=".14"/></pattern>
+</defs>
+<rect width="1000" height="250" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="250" fill="url(#dots)"/>
+<g fill="#318fff" opacity=".45"><rect x="16" y="12" width="35" height="3" rx="1"/><rect x="28" y="28" width="82" height="3" rx="1"/><rect x="40" y="44" width="129" height="3" rx="1"/><rect x="16" y="60" width="64" height="3" rx="1"/><rect x="28" y="76" width="111" height="3" rx="1"/><rect x="40" y="92" width="46" height="3" rx="1"/><rect x="16" y="108" width="93" height="3" rx="1"/><rect x="28" y="124" width="140" height="3" rx="1"/><rect x="40" y="140" width="75" height="3" rx="1"/><rect x="16" y="156" width="122" height="3" rx="1"/><rect x="28" y="172" width="57" height="3" rx="1"/><rect x="40" y="188" width="104" height="3" rx="1"/><rect x="16" y="204" width="39" height="3" rx="1"/><rect x="28" y="220" width="86" height="3" rx="1"/><rect x="40" y="236" width="133" height="3" rx="1"/></g>
+<rect x="60" y="71" width="150" height="108" rx="15" fill="#061227" stroke="#007bff" stroke-width="2"/>
+<path d="M92 88h1m10 0h1m10 0h1" stroke="#499fff" stroke-width="5" stroke-linecap="round"/>
+<path d="M112 115l-20 18 20 18m46-36 20 18-20 18m-15-43-16 50" fill="none" stroke="#52baff" stroke-width="7" stroke-linejoin="round"/>
+<g transform="translate(865 125)" stroke="#00ffaa" fill="none" stroke-width="2">
+<g transform="rotate(0)"><path d="M-30 -45v-26l-49 -49M-10 -45v-52M10 -45v-39l49 -49M30 -45v-18l31 -31h29" opacity=".65"/><circle cx="-10" cy="-101" r="4"/><circle cx="94" cy="-94" r="4" fill="#00ffaa"/></g><g transform="rotate(90)"><path d="M-30 -45v-26l-49 -49M-10 -45v-52M10 -45v-39l49 -49M30 -45v-18l31 -31h29" opacity=".65"/><circle cx="-10" cy="-101" r="4"/><circle cx="94" cy="-94" r="4" fill="#00ffaa"/></g><g transform="rotate(180)"><path d="M-30 -45v-26l-49 -49M-10 -45v-52M10 -45v-39l49 -49M30 -45v-18l31 -31h29" opacity=".65"/><circle cx="-10" cy="-101" r="4"/><circle cx="94" cy="-94" r="4" fill="#00ffaa"/></g><g transform="rotate(270)"><path d="M-30 -45v-26l-49 -49M-10 -45v-52M10 -45v-39l49 -49M30 -45v-18l31 -31h29" opacity=".65"/><circle cx="-10" cy="-101" r="4"/><circle cx="94" cy="-94" r="4" fill="#00ffaa"/></g>
+<rect x="-46" y="-46" width="92" height="92" rx="10" fill="#082524"/>
+<path d="M-32 0h14l7-21L3 22 13 0h19" stroke-width="5" stroke-linejoin="round"/>
+</g>
+<path d="M275 52H725M275 207H725" stroke="url(#line)" stroke-width="3"/>
+<g text-anchor="middle" font-family="DejaVu Sans,sans-serif"><text x="500" y="139" font-size="82" font-weight="bold" letter-spacing="3" fill="#fff">BRINTCH</text>
+<text x="500" y="178" font-size="22" fill="#d2eaff">I write code. I build hardware. I invent.</text></g></svg>
