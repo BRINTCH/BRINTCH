@@ -14,7 +14,9 @@ I build software and invent electronic devices. My favorite part is making the t
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" width="32" height="32" align="middle" alt=""> **C++** &nbsp; &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/arduino/arduino-original.svg" width="32" height="32" align="middle" alt=""> **Arduino** &nbsp; &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="32" height="32" align="middle" alt=""> **Git**
 
-### Featured project
+### Featured projects
+
+[**BRINTCH DevTools**](https://brintch.github.io/devtools/) · Explore public GitHub repositories, filter electronics projects and export your selection as JSON. [Source code](https://github.com/BRINTCH/devtools)
 
 [**LED Visual Signal System**](https://github.com/BRINTCH/LED-Visual-Signal-System.) · A programmable status light that shows at a glance whether an Arduino is still running its main loop.
 
